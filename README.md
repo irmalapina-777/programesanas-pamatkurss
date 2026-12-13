@@ -24,8 +24,13 @@ Projekts ir licencēts ar MIT licenci
 - Tukša ievade (Enter) un abc pie float() izraisa ValueError.
 - Bīstamākā ievade ir tukša ievade (Enter), jo to visvieglāk izdarīt nejauši.
 ### 2.3 Matemātika un f-strings
-- // atgriež veselo dalījuma daļu (17 // 5 dod 3), bet % — atlikumu (17 % 5 dod 2)
-- ** ir kāpināšana (2 ** 3 dod 8)
-- f"..." ļauj ievietot mainīgos un izteiksmes figūriekavās {}, bet :.1f noapaļo daļskaitli līdz vienam ciparam aiz punkta (3.3333333333333335 kļūst par 3.3)
-- Ja pirms pēdiņām nav burta f, figūriekavas tiek izdrukātas kā parasts teksts
-- Ja somā ietilpst 0 mantu, rodas ZeroDivisionError, jo ar nulli dalīt nevar
+- // atgriež veselo dalījuma daļu (17 // 5 dod 3), bet % — atlikumu (17 % 5 dod 2).
+- ** ir kāpināšana (2 ** 3 dod 8).
+- f"..." ļauj ievietot mainīgos un izteiksmes figūriekavās {}, bet :.1f noapaļo daļskaitli līdz vienam ciparam aiz punkta (3.3333333333333335 kļūst par 3.3).
+- Ja pirms pēdiņām nav burta f, figūriekavas tiek izdrukātas kā parasts teksts.
+- Ja somā ietilpst 0 mantu, rodas ZeroDivisionError, jo ar nulli dalīt nevar.
+### 2.4 Koda stils
+- Mainīgajiem jāizmanto snake_case un skaidri nosaukumi, lai cits cilvēks uzreiz saprastu, kas tajos glabājas.
+- Labs mainīgā vārds ir svarīgāks par komentāru, jo pats kods kļūst lasāmāks.
+- Komentāriem jāskaidro kāpēc kas tiek darīts, nevis jāatkārto jau redzamais kods.
+- PEP 8 stils (atstarpes ap operatoriem, tukšas rindas starp daļām un docstring """...""" sākumā) padara kodu sakārtotu un vieglāk lasāmu.
