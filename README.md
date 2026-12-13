@@ -35,8 +35,15 @@ Projekts ir licencēts ar MIT licenci
 - Komentāriem jāskaidro kāpēc kas tiek darīts, nevis jāatkārto jau redzamais kods.
 - PEP 8 stils (atstarpes ap operatoriem, tukšas rindas starp daļām un docstring """...""" sākumā) padara kodu sakārtotu un vieglāk lasāmu.
   
+  ## Skaitļu duelītis
+Palaišana: python uzdevumi/26.py
+Formula: pamata_punkti = speks ** 2, punkti = pamata_punkti * veiksme, zvaigznes = pamata_punkti // 10, atlikums = pamata_punkti % 10
+Darba vieta: strādāju pie galda ar ērtu apgaismojumu un datoru, izmantojot GitHub repozitoriju programmesanas-pamatkurss zarā main
+  
   ### 2.5 Plānošana un pseidokods
 - Pirms koda rakstīšanas ir vērts sadalīt spēles loģiku numurētos soļos (ievade, apstrāde, izvade), lai katrā solī būtu viena skaidra darbība
 - Mainīgo tabula ar datu tipiem (str, int, float) un to avotiem (input() vai aprēķins) palīdz izvairīties no tipu kļūdām un svārstīgiem nosaukumiem
 - Formulas pārbaude ar roku (mazs, vidējs un liels komplekts) un salīdzināšana ar kodu ļauj pārliecināties, ka aprēķini dod loģiskus rezultātus un sakrīt ar gaidīto
 - Atsevišķs plāna fails (uzdevumi/25_plans.md) un testa kods (uzdevumi/25.py) saglabā gan ieceri, gan pārbaudi pārskatāmā veidā
+
+   
