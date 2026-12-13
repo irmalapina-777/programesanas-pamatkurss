@@ -37,7 +37,9 @@ Projekts ir licencēts ar MIT licenci
   
   ## Skaitļu duelītis
 Palaišana: python uzdevumi/26.py
+
 Formula: pamata_punkti = speks ** 2, punkti = pamata_punkti * veiksme, zvaigznes = pamata_punkti // 10, atlikums = pamata_punkti % 10
+
 Darba vieta: strādāju pie galda ar ērtu apgaismojumu un datoru, izmantojot GitHub repozitoriju programmesanas-pamatkurss zarā main
   
   ### 2.5 Plānošana un pseidokods
