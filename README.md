@@ -23,3 +23,9 @@ Projekts ir licencēts ar MIT licenci
 - Pie HP = 0 rezultāts ir 0.0, pie HP = -50 programma neapstājas, bet negatīvs HP spēlē nav loģisks.
 - Tukša ievade (Enter) un abc pie float() izraisa ValueError.
 - Bīstamākā ievade ir tukša ievade (Enter), jo to visvieglāk izdarīt nejauši.
+### 2.3 Matemātika un f-strings
+- // atgriež veselo dalījuma daļu (17 // 5 dod 3), bet % — atlikumu (17 % 5 dod 2)
+- ** ir kāpināšana (2 ** 3 dod 8)
+- f"..." ļauj ievietot mainīgos un izteiksmes figūriekavās {}, bet :.1f noapaļo daļskaitli līdz vienam ciparam aiz punkta (3.3333333333333335 kļūst par 3.3)
+- Ja pirms pēdiņām nav burta f, figūriekavas tiek izdrukātas kā parasts teksts
+- Ja somā ietilpst 0 mantu, rodas ZeroDivisionError, jo ar nulli dalīt nevar
