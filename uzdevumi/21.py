@@ -13,8 +13,8 @@ print(type(c))
 # Minējums: domāju, ka a + a būs "55" (tekstu savienošana), nevis 10.
 print(a + a)
 # 2. uzdevums: Varoņa punktu rēķinātājs
-vards = input("Ievadi varoņa vārdu:lācis ")
-punkti = int(input("Ievadi bāzes punktus:desmit "))
+vards = input("Ievadi varoņa vārdu: ")
+punkti = int(input("Ievadi bāzes punktus: "))
 reizinatajs = float(input("Ievadi reizinātāju: "))
 
 kopa = punkti * reizinatajs
