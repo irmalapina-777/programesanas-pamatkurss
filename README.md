@@ -34,3 +34,9 @@ Projekts ir licencēts ar MIT licenci
 - Labs mainīgā vārds ir svarīgāks par komentāru, jo pats kods kļūst lasāmāks.
 - Komentāriem jāskaidro kāpēc kas tiek darīts, nevis jāatkārto jau redzamais kods.
 - PEP 8 stils (atstarpes ap operatoriem, tukšas rindas starp daļām un docstring """...""" sākumā) padara kodu sakārtotu un vieglāk lasāmu.
+  
+  ### 2.5 Plānošana un pseidokods
+- Pirms koda rakstīšanas ir vērts sadalīt spēles loģiku numurētos soļos (ievade, apstrāde, izvade), lai katrā solī būtu viena skaidra darbība
+- Mainīgo tabula ar datu tipiem (str, int, float) un to avotiem (input() vai aprēķins) palīdz izvairīties no tipu kļūdām un svārstīgiem nosaukumiem
+- Formulas pārbaude ar roku (mazs, vidējs un liels komplekts) un salīdzināšana ar kodu ļauj pārliecināties, ka aprēķini dod loģiskus rezultātus un sakrīt ar gaidīto
+- Atsevišķs plāna fails (uzdevumi/25_plans.md) un testa kods (uzdevumi/25.py) saglabā gan ieceri, gan pārbaudi pārskatāmā veidā
