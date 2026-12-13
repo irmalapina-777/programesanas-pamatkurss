@@ -44,6 +44,25 @@
    - punkti = 49 * 1.5 = 73.5
    - zvaigznes = 49 // 10 = 4
    - atlikums = 49 % 10 = 9
+     ## Pārbaude ar roku (3 komplekti)
+1. *Mazs* (speks = 3, veiksme = 2.0):
+   - pamata_punkti = 3 ** 2 = 9
+   - punkti = 9 * 2.0 = 18.0
+   - zvaigznes = 9 // 10 = 0
+   - atlikums = 9 % 10 = 9
+2. *Vidējs* (speks = 7, veiksme = 1.5):
+   - pamata_punkti = 7 ** 2 = 49
+   - punkti = 49 * 1.5 = 73.5
+   - zvaigznes = 49 // 10 = 4
+   - atlikums = 49 % 10 = 9
+3. *Liels* (speks = 10, veiksme = 1.25):
+   - pamata_punkti = 10 ** 2 = 100
+   - punkti = 100 * 1.25 = 125.0
+   - zvaigznes = 100 // 10 = 10
+   - atlikums = 100 % 10 = 0
+
+## Secinājums
+Formulu ir vērts pārbaudīt pirms visas programmas rakstīšanas, jo tā uzreiz parāda, vai aprēķini dod loģiskus rezultātus un vai int un float tipi strādā pareizi.
 3. *Liels* (speks = 10, veiksme = 1.25):
    - pamata_punkti = 10 ** 2 = 100
    - punkti = 100 * 1.25 = 125.0
@@ -52,3 +71,4 @@
 
 ## Secinājums
 Formulu ir vērts pārbaudīt pirms visas programmas rakstīšanas, jo tā uzreiz parāda, vai rezultāti ir loģiski un vai datu tipi (int, float) nesagādā negaidītas kļūdas.
+
